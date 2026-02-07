@@ -1,0 +1,30 @@
+# Dependencies (VERY IMPORTANT)
+node_modules/
+vendor/
+
+# Backups
+backups/
+*.bak
+*.backup*
+*.old
+
+# Uploads / private files
+uploads/
+assets/uploads/
+public/uploads/
+
+# Logs / runtime
+logs/
+tmp/
+cache/
+sessions/
+
+# Secrets
+.env
+.env.*
+config/database.php
+config/secrets.php
+
+# OS junk
+.DS_Store
+Thumbs.db
